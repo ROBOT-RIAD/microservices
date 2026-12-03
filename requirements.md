@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-Build a learning-focused E-Commerce Microservices Backend using Python, Django REST Framework (DRF), PostgreSQL, and Docker.
+Build a learning-focused E-Commerce Microservices Backend using Python, Django REST Framework (DRF), PostgreSQL, and Docker..,
 
 The application must follow a Microservices Architecture where each business domain operates as an independent service with its own Django application and dedicated PostgreSQL database.
 
